@@ -1,0 +1,218 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+    transition: all 0.2s ease; 
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+body {
+    font-family: "Public Sans", sans-serif; 
+    font-optical-sizing: auto;            
+    
+    font-style: normal;                    
+}
+
+
+
+.dark {
+
+
+    --primary: hsla(200, 20%, 26%, 1);
+    --lightMode: hsla(0, 0%, 80%, 1);
+    --footerbg:hsla(200, 20%, 26%, 1);
+    --inputlight:hsla(0, 0%, 80%, 1);
+    --footerborder: hsla(0, 0%, 80%, 1);
+    --secondary: hsla(200, 20%, 26%, 1);
+    --salecard:hsla(200, 20%, 26%, 1);
+    --salebutton: hsla(0, 0%, 80%, 1);
+    --labelbg: hsla(200, 20%, 26%, 1);
+
+
+   
+
+    
+
+
+
+    
+
+    
+  }
+  
+@layer base {
+    
+  :root {
+
+
+    --primary: hsla(204, 69%, 34%, 1);
+    --borderColor:hsla(0, 0%, 100%, 1);
+    --lightMode:hsla(0,0%,100%,1);
+    --inputlight:hsla(0,0%,100%,1);
+    --defaultDark:hsla(199, 10%, 61%, 1);
+    --footerbg:hsla(0, 0%, 6.67%, 1);
+    --footerborder: rgb(61, 57, 57);
+    --footercard:hsla(0, 0%, 6.67%, 1);
+    --secondary: hsla(24, 95%, 59%, 1);
+    --dark:hsla(200, 20%, 26%, 1);
+    --scrollbar:hsl(204, 8%, 90%);
+    --bggray:hsla(200, 11%, 96%, 1);
+    --salecard:hsla(0, 0%, 0%, 1);
+    --salebutton: hsla(24, 95%, 59%, 1);
+    --textgray:hsla(200, 10%, 31%, 1);
+    --labelbg:hsla(204, 89%, 56%, 1);
+    --tertiary:hsla(51, 85%, 69%, 1);
+    ;
+
+    
+
+
+
+
+
+  }
+  
+  .size-pre-primary-custom {
+    font-size: 12px;         
+    line-height: 16px;       
+    font-weight: 600;        
+    
+  }
+  
+  .size-primary-custom2 {
+    font-size: 14px;         
+    line-height: 20px;       
+    font-weight: 400;        
+    
+  }
+  .size-main-custom {
+    font-size: 48px;         
+    line-height: 56px;       
+    font-weight: 600;        
+    
+  }
+  .size-prons-custom {
+    font-size: 14px;         
+    line-height: 20px;       
+    font-weight: 600;        
+    
+  }
+  .size-prons-custom2 {
+    font-size: 32px;         
+    line-height: 40px;       
+    font-weight: 600;        
+    
+  }
+  .size-cons-custom {
+    font-size: 14px;         
+    line-height: 48px;       
+    font-weight: 700;        
+    
+  }
+  .size-take-custom {
+    font-size: 14px;         
+    line-height: 20px;       
+    font-weight: 600;        
+    
+  }
+  .size-secondary-custom {
+    font-size: 32px;         
+    line-height: 40px;       
+    font-weight: 700;        
+    
+  }
+  .size-tertiary-custom {
+    font-size: 18px;         
+    line-height: 24px;       
+    font-weight: 500;        
+    
+  }
+  .size-tertiary-customs {
+    font-size: 18px;         
+    line-height: 24px;       
+    font-weight: 400;        
+    
+  }
+ 
+ 
+  .size-medium-custom {
+    font-size: 16px;         
+    line-height: 24px;       
+    font-weight: 500;        
+    
+  }
+  .size-medium-sale {
+    font-size: 16px;         
+    line-height: 24px;       
+    font-weight: 600;        
+    
+  }
+  .size-medium-sale2 {
+    font-size: 16px;         
+    line-height: 24px;       
+    font-weight: 400;        
+    
+  }
+  .size-normal {
+    font-size: 11px;         
+    line-height: 13px;       
+    font-weight: 400;        
+    
+  }
+  .size-form-custom {
+    font-size: 20px;         
+    line-height: 28px;       
+    font-weight: 600;        
+    
+  }
+  .size-hero-custom {
+    font-size: 24px;         
+    line-height: 32px;       
+    font-weight: 600;        
+    
+  }
+  .bg-gradient {
+    
+  
+    background: radial-gradient(circle at 75% 50%, #ffffff 0%, #c8b402 100%);
+  }
+  
+
+
+
+  @layer utilities {
+    .scrollbar-hide::-webkit-scrollbar {
+      display: none;
+    }
+    .scrollbar-hide {
+      -ms-overflow-style: none; 
+      scrollbar-width: none; 
+    }
+  
+    .custom-scrollbar {
+      scrollbar-width: thin; /* Firefox-specific */
+      /* scrollbar-color: var(--primary) transparent; Use the primary color */
+      scrollbar-color: #e5e7e9 transparent; /* Use the primary color */
+    }
+  
+    .custom-scrollbar::-webkit-scrollbar {
+      width: 8px; /* Width of the scrollbar */
+      height: 6px; /* Height of the scrollbar (horizontal) */
+    }
+  
+    .custom-scrollbar::-webkit-scrollbar-thumb {
+      background-color: var(--primary); /* Use the primary color for the thumb */
+      border-radius: 10px; /* Rounded edges */
+    }
+  
+    .custom-scrollbar::-webkit-scrollbar-track {
+      background: transparent; /* Background of the scrollbar track */
+    }
+  }
+  
+  
+}
